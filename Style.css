@@ -1,0 +1,70 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0; padding: 0;
+  background: #0a0b10;
+  color: #fff;
+}
+
+/* Navbar */
+.nav {
+  background: #121526;
+  padding: 12px 0;
+  position: sticky;
+  top: 0;
+}
+.nav-wrap {
+  display: flex; justify-content: space-between; align-items: center;
+  width: 90%; margin: auto;
+}
+.brand { font-weight: bold; font-size: 20px; display: flex; align-items: center; gap: 10px; }
+.logo {
+  width: 35px; height: 35px; border-radius: 8px;
+  background: linear-gradient(135deg, #7c4dff, #00e5ff);
+  box-shadow: 0 0 15px #00e5ff;
+}
+.links a {
+  color: #aaa; margin: 0 10px; text-decoration: none;
+}
+.links a:hover { color: #fff; }
+.cta {
+  padding: 8px 14px; background: #00e5ff; color: #000; border-radius: 8px;
+}
+
+/* Hero */
+.hero { padding: 50px 0; text-align: center; }
+.title { font-size: 40px; font-weight: bold; }
+.neon { color: #00e5ff; text-shadow: 0 0 10px #00e5ff, 0 0 20px #7c4dff; }
+.subtitle { color: #ccc; margin: 10px 0 20px; font-size: 18px; }
+.btn {
+  padding: 10px 18px; background: #7c4dff; color: #fff;
+  border-radius: 8px; margin: 5px; text-decoration: none;
+}
+.btn.alt { background: #ff4976; }
+.hero-card {
+  margin-top: 30px; background: #121526; padding: 20px; border-radius: 10px;
+}
+.hero-img {
+  background: #1e2236; padding: 50px; border-radius: 10px; font-weight: bold;
+}
+.stats { display: flex; justify-content: space-around; margin-top: 15px; }
+.stat { text-align: center; }
+
+/* Games */
+.section { padding: 40px 0; }
+.sec-title { font-size: 24px; margin-bottom: 20px; text-align: center; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px,1fr)); gap: 20px; }
+.card {
+  background: #121526; padding: 15px; border-radius: 10px;
+}
+.thumb {
+  background: #1e2236; padding: 40px 0; text-align: center; border-radius: 10px;
+}
+.badge {
+  display: inline-block; padding: 5px 10px; background: #00e5ff;
+  border-radius: 20px; font-size: 12px; margin: 8px 0; color: #000;
+}
+
+/* Footer */
+.footer {
+  background: #0f1220; padding: 15px; text-align: center; color: #aaa;
+}
